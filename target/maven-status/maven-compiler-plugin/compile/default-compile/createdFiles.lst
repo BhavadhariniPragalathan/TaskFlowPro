@@ -1,0 +1,17 @@
+com/taskflow/backend/service/TaskService.class
+com/taskflow/backend/service/UserService.class
+com/taskflow/backend/dto/TaskRequestDTO.class
+com/taskflow/backend/exception/GlobalExceptionHandler.class
+com/taskflow/backend/controller/AuthController.class
+com/taskflow/backend/repository/TaskRepository.class
+com/taskflow/backend/security/JwtAuthenticationFilter.class
+com/taskflow/backend/entity/Task.class
+com/taskflow/backend/controller/UserController.class
+com/taskflow/backend/entity/User.class
+com/taskflow/backend/exception/UserNotFoundException.class
+com/taskflow/backend/repository/UserRepository.class
+com/taskflow/backend/BackendApplication.class
+com/taskflow/backend/HelloController.class
+com/taskflow/backend/security/JwtUtil.class
+com/taskflow/backend/controller/TaskController.class
+com/taskflow/backend/security/SecurityConfig.class
